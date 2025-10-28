@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Контакты | Школа футбола</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="container header-container">
+        <div class="logo">
+          <a href="index.html">
+            <i class="fas fa-futbol logo-icon"></i>
+            Football School
+          </a>
+        </div>
+        <button class="mobile-menu-btn">
+          <i class="fas fa-bars"></i>
+        </button>
+        <nav>
+          <ul>
+            <li><a href="index.html">Главная</a></li>
+            <li><a href="courses.html">Курсы</a></li>
+            <li><a href="trainers.html">Тренеры</a></li>
+            <li><a href="about.html">О нас</a></li>
+            <li><a href="contacts.html" class="active">Контакты</a></li>
+          </ul>
+        </nav>
+        <div class="auth">
+          <button class="btn-login">Войти</button>
+          <button class="btn-register">Регистрация</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-hero">
+        <div class="container">
+          <h1>Контакты</h1>
+          <p>Свяжитесь с нами для получения дополнительной информации или записи на тренировку</p>
+        </div>
+      </section>
+
+      <section class="contact-info">
+        <div class="container">
+          <div class="contact-grid">
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-map-marker-alt"></i>
+              </div>
+              <h3>Адрес</h3>
+              <p>г. Москва, ул. Спортивная, 15</p>
+              <p>Стадион "Юность", вход с западной стороны</p>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-phone"></i>
+              </div>
+              <h3>Телефон</h3>
+              <p>+7 (495) 123-45-67</p>
+              <p>+7 (495) 123-45-68 (администратор)</p>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+              </div>
+              <h3>Email</h3>
+              <p>info@footballschool.ru</p>
+              <p>admission@footballschool.ru (для записи)</p>
+            </div>
+            <div class="contact-item">
+              <div class="contact-icon">
+                <i class="fas fa-clock"></i>
+              </div>
+              <h3>Время работы</h3>
+              <p>Пн-Пт: 9:00 - 21:00</p>
+              <p>Сб-Вс: 10:00 - 18:00</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact-content">
+        <div class="container">
+          <div class="contact-wrapper">
+            <div class="contact-form">
+              <h2>Свяжитесь с нами</h2>
+              <p>Заполните форму ниже, и мы свяжемся с вами в ближайшее время</p>
+              
+              <form id="contactForm">
+                <div class="form-group">
+                  <label for="name">Ваше имя *</label>
+                  <input type="text" id="name" name="name" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="phone">Телефон *</label>
+                  <input type="tel" id="phone" name="phone" required>
+                </div>
+                
+                <div class="form-group">
+                  <label for="email">Email</label>
+                  <input type="email" id="email" name="email">
+                </div>
+                
+                <div class="form-group">
+                  <label for="course">Интересующий курс</label>
+                  <select id="course" name="course">
+                    <option value="">Выберите курс</option>
+                    <option value="children">Детские группы (4-12 лет)</option>
+                    <option value="teen">Подростковые группы (13-17 лет)</option>
+                    <option value="adult">Взрослые группы</option>
+                    <option value="individual">Индивидуальные тренировки</option>
+                  </select>
+                </div>
+                
+                <div class="form-group">
+                  <label for="message">Сообщение</label>
+                  <textarea id="message" name="message" rows="5"></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-full">Отправить сообщение</button>
+              </form>
+            </div>
+            
+            <div class="contact-map">
+              <h2>Мы на карте</h2>
+              <div class="map-container">
+                <!-- Здесь будет встроенная карта -->
+                <div class="map-placeholder">
+                  <i class="fas fa-map-marked-alt"></i>
+                  <p>Карта расположения нашей школы</p>
+                  <p>г. Москва, ул. Спортивная, 15</p>
+                </div>
+              </div>
+              
+              <div class="transport-info">
+                <h3>Как добраться</h3>
+                <div class="transport-item">
+                  <i class="fas fa-subway"></i>
+                  <div>
+                    <p><strong>Метро:</strong> ст. "Спортивная" (5 минут пешком)</p>
+                  </div>
+                </div>
+                <div class="transport-item">
+                  <i class="fas fa-bus"></i>
+                  <div>
+                    <p><strong>Автобус:</strong> ост. "Стадион" (№ 12, 45, 64)</p>
+                  </div>
+                </div>
+                <div class="transport-item">
+                  <i class="fas fa-car"></i>
+                  <div>
+                    <p><strong>На машине:</strong> бесплатная парковка на территории</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="faq">
+        <div class="container">
+          <h2>Часто задаваемые вопросы</h2>
+          <div class="faq-list">
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>Как записаться на первую тренировку?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Вы можете записаться на первую пробную тренировку через форму на сайте, по телефону или лично посетив нашу школу. Первая тренировка бесплатна и поможет вам познакомиться с тренером, методикой и атмосферой нашей школы.</p>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>Что нужно взять с собой на первую тренировку?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Для первой тренировки достаточно спортивной формы (футболка, шорты/спортивные штаны) и кроссовок. Футбольные бутсы и щитки можно приобрести позже, если вы решите продолжить занятия.</p>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>Можно ли присутствовать родителям на тренировках?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>Да, родители могут присутствовать на тренировках, особенно для детей младшего возраста. У нас есть специальная зона для ожидания с обзором на поле. Однако мы просим не вмешиваться в тренировочный процесс.</p>
+              </div>
+            </div>
+            
+            <div class="faq-item">
+              <div class="faq-question">
+                <h3>Что делать, если я пропустил тренировку?</h3>
+                <i class="fas fa-chevron-down"></i>
+              </div>
+              <div class="faq-answer">
+                <p>При пропуске тренировки по уважительной причине (болезнь, отъезд) мы предлагаем возможность отработать пропущенное занятие в другой группе аналогичного уровня в течение месяца.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Школа футбола</h3>
+            <p>
+              Профессиональное обучение футболу для детей и взрослых с 2010
+              года.
+            </p>
+            <div class="social-links">
+              <a href="#"><i class="fab fa-vk"></i></a>
+              <a href="#"><i class="fab fa-telegram"></i></a>
+              <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+          </div>
+          <div class="footer-section">
+            <h3>Контакты</h3>
+            <p>
+              <i class="fas fa-map-marker-alt"></i> г. Москва, ул. Спортивная,
+              15
+            </p>
+            <p><i class="fas fa-phone"></i> +7 (495) 123-45-67</p>
+            <p><i class="fas fa-envelope"></i> info@footballschool.ru</p>
+          </div>
+          <div class="footer-section">
+            <h3>Расписание</h3>
+            <p>Пн-Пт: 9:00 - 21:00</p>
+            <p>Сб-Вс: 10:00 - 18:00</p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Школа футбола. Все права защищены.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Мобильное меню
+      document
+        .querySelector(".mobile-menu-btn")
+        .addEventListener("click", function () {
+          document.querySelector("nav").classList.toggle("active");
+        });
+
+      // FAQ аккордеон
+      document.querySelectorAll('.faq-question').forEach(question => {
+        question.addEventListener('click', () => {
+          const answer = question.nextElementSibling;
+          const icon = question.querySelector('i');
+          
+          answer.classList.toggle('active');
+          icon.classList.toggle('fa-chevron-down');
+          icon.classList.toggle('fa-chevron-up');
+        });
+      });
+
+      // Обработка формы
+      document.getElementById('contactForm').addEventListener('submit', function(e) {
+        e.preventDefault();
+        alert('Спасибо! Ваше сообщение отправлено. Мы свяжемся с вами в ближайшее время.');
+        this.reset();
+      });
+    </script>
+  </body>
+</html>
